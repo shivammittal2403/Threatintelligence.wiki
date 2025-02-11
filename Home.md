@@ -44,3 +44,5 @@
 * 1. https://car.mitre.org/analytics/
 1. https://engage.mitre.org/
 1. https://ctftime.org/writeup/22389
+1. https://ctfsearch.hackmap.win/
+1. https://heystacks.com/
