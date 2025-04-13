@@ -46,3 +46,4 @@
 1. https://ctftime.org/writeup/22389
 1. https://ctfsearch.hackmap.win/
 1. https://heystacks.com/
+* https://www.hendryadrian.com/threat-research/
