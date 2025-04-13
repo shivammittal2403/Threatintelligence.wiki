@@ -47,3 +47,5 @@
 1. https://ctfsearch.hackmap.win/
 1. https://heystacks.com/
 * https://www.hendryadrian.com/threat-research/
+* https://www.vmray.com/analyses/Backdoored-Apache-Config-Script-drops-XMRig/report/overview.html
+* https://socradar.io/labs/threat-actor/
