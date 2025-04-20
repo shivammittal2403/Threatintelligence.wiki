@@ -49,5 +49,5 @@
 * https://www.hendryadrian.com/threat-research/
 * https://www.vmray.com/analyses/Backdoored-Apache-Config-Script-drops-XMRig/report/overview.html
 * https://socradar.io/labs/threat-actor/
-https://app.venarix.com/entities/grid
-https://application.security/free/OWASP-Top-10-for-Kubernetes
+* https://app.venarix.com/entities/grid
+* https://application.security/free/OWASP-Top-10-for-Kubernetes
